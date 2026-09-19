@@ -24,7 +24,7 @@
 </details>
 
 
-### Projects:
+### Projects
 * **[alpican](https://github.com/99-blossom/alpican)** — Alpine Linux port for **Redmi 9C NFC** / **blossom** (please check **[THIS](https://github.com/99-blossom/alpican#other-blossom-devices)** out before installing)
 * **[angentoo](https://github.com/99-blossom/angentoo)** — Gentoo Linux port for **Redmi 9C NFC**
 
