@@ -29,7 +29,4 @@
 * **[angentoo](https://github.com/99-blossom/angentoo)** — Gentoo Linux port for **Redmi 9C NFC**
 
 ### Useful links
-- **[kernel_xiaomi_blossom_gnulinux](https://github.com/99-blossom/kernel_xiaomi_blossom_gnulinux)** — Kernel sources used in the Alpican project. These sources are **not used in Angentoo**, as the original Angentoo kernel sources have been lost.
-
->[!NOTE]
-> Despite the `-gnulinux` suffix in the repository name, the kernel is **not limited to GNU/Linux systems**. GNU-free distributions are also supported.
+- **[kernel_xiaomi_blossom_linux](https://github.com/99-blossom/kernel_xiaomi_blossom_linux)** — Kernel sources used in the Alpican project. These sources are **not used in Angentoo**, as the original Angentoo kernel sources have been lost.
