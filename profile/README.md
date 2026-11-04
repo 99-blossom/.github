@@ -1,8 +1,5 @@
 ## 99-blossom
 
-> [!CAUTION]
-> **U-Boot** is **absolutely fucking** broken.
-
 <details>
   <summary><strong>Devices Included In Blossom</strong></summary>
 
@@ -25,7 +22,7 @@
 
 
 ### Projects
-* **[alpican](https://github.com/99-blossom/alpican)** — Alpine Linux port for **Redmi 9C NFC** / **blossom** (please check **[THIS](https://github.com/99-blossom/alpican#other-blossom-devices)** out before installing)
+* **[alpican](https://github.com/99-blossom/alpican)** — Alpine Linux port for `xiaomi-blossom`
 * **[angentoo](https://github.com/99-blossom/angentoo)** — Gentoo Linux port for **Redmi 9C NFC**
 
 ### Useful links
