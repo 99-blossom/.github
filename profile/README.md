@@ -1,7 +1,7 @@
 ## 99-blossom
 
 <div>
-  <img align="right" width="35%" src="./angelica.png">
+  <img align="right" width="25%" src="./angelica.png">
 </div>
 
 <details>
